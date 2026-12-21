@@ -4,7 +4,8 @@ A Tableau dashboard that compares Utah towns by **how fast homes sell** and **ho
 
 **[View the interactive dashboard on Tableau Public →](https://public.tableau.com/app/profile/trung.nguyen4501/viz/UtahRealtorMarkets/UtahRealtorMarkets)**
 
-**Tools:** Tableau, Python (pandas) for data prep · **Context:** my rebuild of a 3-person team project from MSBA Data Visualization (IS 6491), University of Utah, Fall 2026
+**Tools:** Tableau, Python (pandas) for data prep 
+**Context:** My rebuild of a 3-person team project from MSBA project Fall 2026
 
 ![Utah realtor markets dashboard](dashboard.png)
 
